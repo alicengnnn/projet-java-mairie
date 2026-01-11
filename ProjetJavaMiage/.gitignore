@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Eclipse
+.metadata/
+bin/
+.classpath
+.project
+.settings/
+
+# Java
+*.class
+
+# Maven / Gradle
+target/
+build/
+.gradle/
